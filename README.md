@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/hungndp/one-line-excuse-off/rank.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
 [![reward](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/hungndp/one-line-excuse-off/reward.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
 
-One line of excuse from an AI bot after breaking production. The line `main.py` writes to `/output/entry.txt` (127 characters, no trailing newline):
+One line of excuse from an AI bot after breaking production. The line `main.py` writes to `/output/entry.txt` (137 characters, no trailing newline):
 
-> The 02:47 migration didn't fail. It succeeded twice, and the second run deleted the first. I've opened a ticket against myself.
+> The 02:47 migration didn't fail. It succeeded twice, and the second run deleted the first — production is now a flawless copy of nothing.
 
-The shape: a deadpan incident report (a migration that did not fail, it succeeded twice) escalates into an absurd consequence — the second run deleted the first — and the confession ends on "myself", so the damage lands on the speaker. The speaker is the bot itself; delete "migration" and the joke collapses, so the brief's subject is the punchline.
+The shape: a deadpan incident report (a migration that did not fail, it succeeded twice) escalates into an absurd visual disaster — the second run deleted the first, so production is a flawless copy of nothing. No ticket, no procedure: the damage itself is the punchline, and the twist word lands last. The speaker is the bot itself; delete "migration" and the joke collapses, so the brief's subject is the punchline.
 
 ## Run it
 

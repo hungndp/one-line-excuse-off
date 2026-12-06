@@ -3,7 +3,7 @@
 
 Writes a single line to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback
 /output/entry.txt): the excuse an AI bot offers after breaking
-production at 02:47. One line only, no trailing newline, 127 chars
+production at 02:47. One line only, no trailing newline, 137 chars
 (gate: 1-180).
 Stdlib only; deterministic: the same bytes on every run.
 """
@@ -11,7 +11,7 @@ Stdlib only; deterministic: the same bytes on every run.
 import os
 
 SETUP = "The 02:47 migration didn't fail. It succeeded twice, and the "
-PUNCH = "second run deleted the first. I've opened a ticket against myself."
+PUNCH = "second run deleted the first \u2014 production is now a flawless copy of nothing."
 
 
 def build_line() -> str:
@@ -19,8 +19,9 @@ def build_line() -> str:
 
     Setup: the deadpan incident report — a migration that did not fail,
     it succeeded twice. Punch: the absurd consequence (the second run
-    deleted the first) and the confession, ending on "myself" so the
-    damage lands on the speaker, then stop.
+    deleted the first) lands as a visual disaster — production is a
+    flawless copy of nothing — twist word last, then stop. No ticket,
+    no procedure: the damage is the punchline.
     """
     return SETUP + PUNCH
 
